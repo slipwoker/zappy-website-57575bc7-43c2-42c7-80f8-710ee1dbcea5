@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://l-s-locksmith-57575bc7.zappy5.app/sitemap.xml
